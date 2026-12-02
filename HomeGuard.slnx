@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HomeGuard.Core/HomeGuard.Core.csproj" />
+  <Project Path="HomeGuard.Repository/HomeGuard.Repository.csproj" />
+  <Project Path="HomeGuard.Service/HomeGuard.Service.csproj" />
+  <Project Path="HomeGuard/HomeGuard.csproj" />
+</Solution>

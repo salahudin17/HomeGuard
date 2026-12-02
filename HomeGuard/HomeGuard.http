@@ -1,0 +1,6 @@
+@HomeGuard_HostAddress = http://localhost:5193
+
+GET {{HomeGuard_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
